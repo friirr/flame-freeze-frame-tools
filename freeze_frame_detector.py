@@ -8,6 +8,7 @@ Script Name: Freeze Frame Tools
 Script Version: v6.1.0
 Flame Version: 2026.2
 Written by: Gordon Fischer
+elbfischer.net/compositing
 Creation Date: 09.04.26
 """
 
